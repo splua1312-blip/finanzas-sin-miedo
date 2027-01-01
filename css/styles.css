@@ -268,7 +268,7 @@ img { max-width: 100%; display: block; }
   padding-top: 18px;
   border-top: 1px dashed var(--border);
 }
-.price { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 1.25rem; color: var(--green-900); }
+.price { line-height: 1.25; font-family: "Poppins", sans-serif; font-weight: 700; font-size: 1.25rem; color: var(--green-900); }
 .price small { font-weight: 500; font-size: 0.7rem; color: var(--ink-500); }
 
 /* Benefits */
